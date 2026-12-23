@@ -39,3 +39,8 @@ extern CINTOptimizerFunction int3c2e_optimizer;
 extern CINTIntegralFunction int3c2e_cart;
 extern CINTIntegralFunction int3c2e_sph;
 
+/* (i|R12 |j) */
+extern CINTOptimizerFunction int2c2e_optimizer;
+extern CINTIntegralFunction int2c2e_cart;
+extern CINTIntegralFunction int2c2e_sph;
+
