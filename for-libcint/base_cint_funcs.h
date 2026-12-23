@@ -16,12 +16,6 @@ typedef CACHE_SIZE_T CINTIntegralFunction(double *out, FINT *dims, FINT *shls,
                                   CINTOpt *opt, double *cache);
 #endif
 
-/* Plain ERI (ij|kl) */
-extern CINTOptimizerFunction int2e_optimizer;
-extern CINTIntegralFunction int2e_cart;
-extern CINTIntegralFunction int2e_sph;
-extern CINTIntegralFunction int2e_spinor;
-
 /* <i|OVLP |j> */
 extern CINTOptimizerFunction int1e_ovlp_optimizer;
 extern CINTIntegralFunction int1e_ovlp_cart;
@@ -34,4 +28,14 @@ extern CINTIntegralFunction int1e_nuc_cart;
 extern CINTIntegralFunction int1e_nuc_sph;
 extern CINTIntegralFunction int1e_nuc_spinor;
 
+/* Plain ERI (ij|kl) */
+extern CINTOptimizerFunction int2e_optimizer;
+extern CINTIntegralFunction int2e_cart;
+extern CINTIntegralFunction int2e_sph;
+extern CINTIntegralFunction int2e_spinor;
+
+/* (i j|R12 |k) */
+extern CINTOptimizerFunction int3c2e_optimizer;
+extern CINTIntegralFunction int3c2e_cart;
+extern CINTIntegralFunction int3c2e_sph;
 
