@@ -16,8 +16,8 @@ Just grab the wrap file corresponding to the version you want to use ...
 # create a `subprojects` folder if it does not exists yet
 mkdir subprojects
 
-# download wrap file, here for libcint v6.1.3:
-wget https://github.com/pierre-24/libcint-meson/releases/download/v0.4.0/libcint_v6.1.3.wrap -O subprojects/libcint.wrap
+# download wrap file, here for libcint v6.2.1:
+wget https://github.com/pierre-24/libcint-meson/releases/download/v0.4.0/libcint_v6.2.1.wrap -O subprojects/libcint.wrap
 ```
 
 ... and add something like this in your `meson.build`:
@@ -63,7 +63,7 @@ In practice, to test your changes, run
 
 ```bash
 # generate libcint & files
-./generate.sh v6.1.3 v0.4.0
+./generate.sh v6.2.1 v0.4.0
 
 # tests
 ./test.sh
